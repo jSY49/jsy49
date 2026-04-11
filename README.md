@@ -30,11 +30,11 @@
  <br/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=plastic-square&logo=Firebase&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=plastic-square&logo=C&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=plastic-square&logo=C&logoColor=white"/>
   
     
   #### :pencil2: language :pencil2:
-  
- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jsy49&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+ [![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=jsy49&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
   <br/><br/>
   
   <!--
